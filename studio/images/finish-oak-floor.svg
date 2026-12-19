@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="50" y="0" fill="#C9A36E"/>
+  <rect width="400" height="50" y="50" fill="#B89262"/>
+  <rect width="400" height="50" y="100" fill="#D4B07A"/>
+  <rect width="400" height="50" y="150" fill="#A67C4E"/>
+  <rect width="400" height="50" y="200" fill="#C4A06A"/>
+  <rect width="400" height="50" y="250" fill="#B68958"/>
+  <g stroke="rgba(90,58,30,0.35)" stroke-width="1" fill="none">
+    <path d="M0 12 H400 M0 24 H400 M0 36 H400"/>
+    <path d="M0 62 H400 M0 74 H400 M0 86 H400"/>
+    <path d="M0 112 H400 M0 124 H400 M0 136 H400"/>
+    <path d="M0 162 H400 M0 174 H400 M0 186 H400"/>
+    <path d="M0 212 H400 M0 224 H400 M0 236 H400"/>
+    <path d="M0 262 H400 M0 274 H400 M0 286 H400"/>
+  </g>
+  <g fill="rgba(72,46,24,0.45)">
+    <rect x="150" y="4" width="3" height="42"/>
+    <rect x="270" y="54" width="3" height="42"/>
+    <rect x="120" y="104" width="3" height="42"/>
+    <rect x="290" y="154" width="3" height="42"/>
+    <rect x="160" y="204" width="3" height="42"/>
+    <rect x="250" y="254" width="3" height="42"/>
+  </g>
+  <g fill="rgba(58,36,18,0.35)">
+    <rect y="48" width="400" height="2"/>
+    <rect y="98" width="400" height="2"/>
+    <rect y="148" width="400" height="2"/>
+    <rect y="198" width="400" height="2"/>
+    <rect y="248" width="400" height="2"/>
+    <rect y="298" width="400" height="2"/>
+  </g>
+</svg>

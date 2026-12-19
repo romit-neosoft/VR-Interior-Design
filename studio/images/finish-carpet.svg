@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <pattern id="weave" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#8E5A40"/>
+      <rect width="4" height="4" fill="#A56B4C"/>
+      <rect x="4" y="4" width="4" height="4" fill="#A56B4C"/>
+      <rect x="4" width="4" height="4" fill="#7A4A34"/>
+      <rect y="4" width="4" height="4" fill="#7A4A34"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="300" fill="url(#weave)"/>
+  <rect width="400" height="28" fill="#5C3828"/>
+  <rect y="272" width="400" height="28" fill="#5C3828"/>
+  <rect width="28" height="300" fill="#5C3828"/>
+  <rect x="372" width="28" height="300" fill="#5C3828"/>
+  <rect x="40" y="40" width="320" height="220" fill="none" stroke="#E7D3C1" stroke-width="3"/>
+  <circle cx="200" cy="150" r="36" fill="none" stroke="#F4E4D4" stroke-width="3"/>
+  <circle cx="200" cy="150" r="10" fill="#F7EADF"/>
+  <circle cx="200" cy="150" r="4" fill="#5C3828"/>
+</svg>
