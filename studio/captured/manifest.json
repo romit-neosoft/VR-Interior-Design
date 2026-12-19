@@ -10,7 +10,9 @@
     "TBL-002": "Main",
     "TBL-003": "Main",
     "TVU-001": "Main",
-    "TVU-002": "Main"
+    "TVU-002": "Main",
+    "DOR-001": "Main",
+    "PLT-001": "Main"
   },
   "captures": {
     "CAB-001": {
@@ -26,10 +28,10 @@
       "Side View": "/captured/CAB-002_side.png?v=1795777806175"
     },
     "SOF-001": {
-      "Main": "/captured/SOF-001_main.png?v=1795777806174",
-      "Front View": "/captured/SOF-001_front.png?v=1795777806174",
-      "Side View": "/captured/SOF-001_side.png?v=1795777806175",
-      "Back View": "/captured/SOF-001_back.png?v=1795777806178"
+      "Main": "/captured/SOF-001_main.png?v=1797682770723",
+      "Front View": "/captured/SOF-001_front.png?v=1797682770730",
+      "Side View": "/captured/SOF-001_side.png?v=1797682770738",
+      "Back View": "/captured/SOF-001_back.png?v=1797682770744"
     },
     "SOF-002": {
       "Main": "/captured/SOF-002_main.png?v=1795777806176",
@@ -44,16 +46,16 @@
       "Main": "/captured/SOF-003_main.png?v=1795777806182"
     },
     "SOF-004": {
-      "Main": "/captured/SOF-004_main.png?v=1795777806180",
-      "Side View": "/captured/SOF-004_side.png?v=1795777806183",
-      "Back View": "/captured/SOF-004_back.png?v=1795777806184",
-      "Front View": "/captured/SOF-004_front.png?v=1795777806186"
+      "Main": "/captured/SOF-004_main.png?v=1797682799005",
+      "Side View": "/captured/SOF-004_side.png?v=1797682799027",
+      "Back View": "/captured/SOF-004_back.png?v=1797682799034",
+      "Front View": "/captured/SOF-004_front.png?v=1797682799016"
     },
     "TBL-001": {
-      "Main": "/captured/TBL-001_main.png?v=1795777806184",
-      "Front View": "/captured/TBL-001_front.png?v=1795777806185",
-      "Back View": "/captured/TBL-001_back.png?v=1795777806187",
-      "Side View": "/captured/TBL-001_side.png?v=1795777806190"
+      "Main": "/captured/TBL-001_main.png?v=1797683280455",
+      "Front View": "/captured/TBL-001_front.png?v=1797683280464",
+      "Back View": "/captured/TBL-001_back.png?v=1797683280479",
+      "Side View": "/captured/TBL-001_side.png?v=1797683280472"
     },
     "TBL-002": {
       "Main": "/captured/TBL-002_main.png?v=1795777806189",
@@ -78,6 +80,18 @@
       "Side View": "/captured/TVU-002_side.png?v=1795777806202",
       "Back View": "/captured/TVU-002_back.png?v=1795777806203",
       "Main": "/captured/TVU-002_main.png?v=1795777806203"
+    },
+    "DOR-001": {
+      "Main": "/captured/DOR-001_main.png?v=1797682875752",
+      "Front View": "/captured/DOR-001_front.png?v=1797682879052",
+      "Side View": "/captured/DOR-001_side.png?v=1797682882219",
+      "Back View": "/captured/DOR-001_back.png?v=1797682884489"
+    },
+    "PLT-001": {
+      "Main": "/captured/PLT-001_main.png?v=1797682895879",
+      "Front View": "/captured/PLT-001_front.png?v=1797682900215",
+      "Side View": "/captured/PLT-001_side.png?v=1797682903790",
+      "Back View": "/captured/PLT-001_back.png?v=1797682909774"
     }
   }
 }
