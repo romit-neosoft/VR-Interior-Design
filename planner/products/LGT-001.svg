@@ -1,8 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" fill="none">
-  <rect width="640" height="640" fill="#F4EFE6"/>
-  <rect x="292" y="48" width="56" height="18" rx="6" fill="#B8A99A"/>
-  <rect x="314" y="66" width="12" height="168" rx="6" fill="#3A342E"/>
-  <ellipse cx="320" cy="292" rx="148" ry="36" fill="#E8E0D4"/>
-  <rect x="172" y="268" width="296" height="92" rx="28" fill="#F7F4EE"/>
-  <ellipse cx="320" cy="360" rx="148" ry="36" fill="#FFF4E6"/>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#382E26"/>
+      <stop offset="100%" stop-color="#1C1612"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="60%" r="42%">
+      <stop offset="0%" stop-color="#FFD996" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFD996" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="drum" x1="164" y1="260" x2="476" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF9F0"/>
+      <stop offset="55%" stop-color="#EFE4D4"/>
+      <stop offset="100%" stop-color="#D4C3AE"/>
+    </linearGradient>
+    <linearGradient id="canopy" x1="276" y1="54" x2="364" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A7664"/>
+      <stop offset="100%" stop-color="#4A3D33"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="320" cy="370" r="240" fill="url(#glow)"/>
+  <!-- Ceiling canopy and suspension rod -->
+  <rect x="276" y="52" width="88" height="22" rx="8" fill="url(#canopy)" stroke="#A7927D" stroke-width="2"/>
+  <rect x="313" y="74" width="14" height="174" rx="5" fill="#5D4E42"/>
+  <rect x="316" y="74" width="4" height="174" fill="#8C7866" opacity="0.65"/>
+  <!-- Drum shade body -->
+  <path d="M164 268 C164 246 476 246 476 268 V396 C476 418 164 418 164 396 Z" fill="url(#drum)" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2.5"/>
+  <!-- Top opening rim -->
+  <ellipse cx="320" cy="268" rx="156" ry="30" fill="#B6A38E" stroke="#FFF4E6" stroke-opacity="0.45" stroke-width="2"/>
+  <ellipse cx="320" cy="270" rx="138" ry="22" fill="#7B6A5A"/>
+  <!-- Warm bottom diffuser -->
+  <ellipse cx="320" cy="396" rx="156" ry="30" fill="#FFE7BE" stroke="#FFF8EC" stroke-opacity="0.6" stroke-width="2"/>
+  <ellipse cx="320" cy="396" rx="116" ry="18" fill="#FFF7E8" opacity="0.85"/>
 </svg>
